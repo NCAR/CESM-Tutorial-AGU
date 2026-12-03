@@ -1,8 +1,8 @@
 # [CESM Tutorial at AGU](https://ncar.github.io/CESM-Tutorial-AGU/README.html)
 
-**Time**: Wednesday, 12/17/2025; 13:00 – 16:30 PM CST
+**Time**: Sunday, 12/06/2025; 8:30 – 12:00 PM Pacific Time
 
-**Location**: New Orleans Ernest N. Morial Convention Center, Room 335-336.
+**Location**: Moscone Center, South, Room 207.
 ___
 
 ![CESM logo](images/CESM_logo.png)
