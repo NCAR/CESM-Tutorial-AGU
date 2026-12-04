@@ -7,7 +7,7 @@ on:
 jobs:
   build:
     if: github.repository == 'NCAR/CESM-Tutorial-AGU'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v7
     - name: Set up Python
